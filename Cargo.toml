@@ -1,0 +1,12 @@
+[package]
+name = "lib189-rs"
+version = "0.0.1"
+edition = "2021"
+license = "MIT"
+description = "lib189"
+repository = "https://github.com/lib189"
+keywords = ["post-quantum", "no_std", "std"]
+categories = ["cryptography", "no-std"]
+readme = "README.md"
+authors = ["Aaron Schnacky <aaronschnacky@gmail.com>"]
+homepage = "https://www.aaronschnacky.com/"
